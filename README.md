@@ -40,7 +40,7 @@ python generate_1_cluster.py
 
 2. **Соберите C++-программу в `.exe`:**
 
-g++ -O2 -std=c++17 main.cpp physics.cpp io.cpp <файл_с_readState>.cpp -o sim.exe
+g++ -O3 -std=c++17 -ffast-math -march=native -flto *.cpp -o sim.exe
 
 3. **Запустите симуляцию из той же папки, где лежат скрипты:**
 
